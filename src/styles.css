@@ -1,1 +1,82 @@
-/* You can add global styles to this file, and also import other style files */
+/* Estilos generales */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+  padding-top: 60px; /* Espacio para el menú fijo */
+}
+
+/* Barra de navegación */
+.navbar {
+  background-color: #dd0031; /* Color rojo oficial de Angular */
+  color: white;
+  padding: 1rem;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  padding-right: 2rem;
+}
+
+.navbar li {
+  margin-left: 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 800px;
+  margin: 20px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Secciones */
+section {
+  margin-bottom: 40px;
+  padding-top: 20px; /* Para que el ancla no quede tapada por el menú */
+  border-bottom: 1px solid #eee;
+  padding-bottom: 20px;
+}
+
+h2, h3 {
+  color: #c3002f;
+}
+
+code, pre {
+  background-color: #2d2d2d;
+  color: #82ff86;
+  padding: 10px;
+  display: block;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  color: #666;
+}
