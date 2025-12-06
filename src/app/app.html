@@ -1,92 +1,326 @@
-<!-- Barra de navegación fija -->
-<nav class="navbar">
-  <h1>Tutorial Angular</h1>
-  <ul>
-    <li><a href="#justificacion">1. Justificación</a></li>
-    <li><a href="#instalacion">2. Instalación</a></li>
-    <li><a href="#primeros-pasos">3. Primeros Pasos</a></li>
-    <li><a href="#utilizacion">4. Utilización</a></li>
-    <li><a href="#funcionamiento">5. Funcionamiento</a></li>
-    <li><a href="#conclusiones">6. Conclusiones</a></li>
-  </ul>
-</nav>
-
-<!-- Contenido principal -->
-<div class="container">
-
-  <header class="hero">
-    <h2>Aprende Angular desde Cero</h2>
-    <p>Un framework poderoso para el desarrollo de aplicaciones web modernas.</p>
-    <p><em>Tutorial realizado por: [TU NOMBRE Y APELLIDOS]</em></p>
-  </header>
-
-  <hr>
-
-  <!-- 1. Justificación -->
-  <section id="justificacion">
-    <h3>1. Justificación del Framework</h3>
-    <p><strong>¿Para qué sirve?</strong> Angular es una plataforma de desarrollo para construir aplicaciones web dinámicas de una sola página (SPA). Permite crear interfaces de usuario reactivas y escalables.</p>
-    <p><strong>¿Qué aplicaciones tiene?</strong> Se usa en webs corporativas, paneles de administración, PWAs (Progressive Web Apps) y aplicaciones móviles híbridas.</p>
-    <p><strong>Lenguajes:</strong> Se apoya principalmente en <strong>TypeScript</strong> (lógica), HTML (plantillas) y CSS/SCSS (estilos).</p>
-    <p><strong>Prerrequisitos:</strong> Se necesita conocimientos de HTML, CSS, JavaScript moderno y tener instalado Node.js.</p>
-  </section>
-
-  <!-- 2. Instalación -->
-  <section id="instalacion">
-    <h3>2. Instalación</h3>
-    <p>Para utilizar Angular, se precisa instalación de herramientas en tu entorno local:</p>
-    <ol>
-      <li>Instalar <strong>Node.js</strong> (versión LTS recomendada).</li>
-      <li>Instalar el CLI de Angular globalmente usando la terminal:
-        <pre><code>npm install -g @angular/cli</code></pre>
-      </li>
-    </ol>
-    <p><strong>Rutas y Variables:</strong> Node.js debe estar agregado al PATH del sistema para ejecutar comandos npm desde cualquier lugar.</p>
-  </section>
-
-  <!-- 3. Primeros Pasos -->
-  <section id="primeros-pasos">
-    <h3>3. Primeros Pasos ("Hola Mundo")</h3>
-    <p>Para crear tu primera aplicación, ejecuta en la terminal:</p>
-    <pre><code>ng new mi-primera-app</code></pre>
-    <p>Selecciona CSS y No a SSR para empezar simple. Luego entra a la carpeta:</p>
-    <pre><code>cd mi-primera-app</code></pre>
-    <p>Y arranca el servidor:</p>
-    <pre><code>ng serve -o</code></pre>
-    <p>Verás la pantalla de bienvenida en <em>localhost:4200</em>.</p>
-  </section>
-
-  <!-- 4. Utilización -->
-  <section id="utilizacion">
-    <h3>4. Utilización del Framework</h3>
-    <p>Angular se basa en la creación de <strong>Componentes</strong>.</p>
+<div class="main-wrapper">
+  <!-- Menú Lateral Fijo -->
+  <nav class="sidebar">
+    <div class="logo-area">
+      <div class="logo-flex">
+        <img
+          src="https://angular.io/assets/images/logos/angular/angular.svg"
+          alt="Logo Angular"
+          class="angular-icon"
+        />
+        <h2>Tutorial</h2>
+      </div>
+    </div>
     <ul>
-      <li><strong>Crear base:</strong> Usamos el comando <code>ng generate component nombre-componente</code> para crear nuevas secciones.</li>
-      <li><strong>Visualizar resultados:</strong> Los cambios en el código se reflejan automáticamente en el navegador gracias al servidor de desarrollo (Hot Reload).</li>
+      <li><a href="#justificacion">1. Justificación</a></li>
+      <li><a href="#instalacion">2. Instalación</a></li>
+      <li><a href="#primeros-pasos">3. Primeros pasos</a></li>
+      <li><a href="#utilizacion">4. Utilización</a></li>
+      <li><a href="#funcionamiento">5. Funcionamiento</a></li>
+      <li><a href="#conclusiones">6. Conclusiones</a></li>
     </ul>
-  </section>
+    <div class="footer-nav">
+      <p>© 2025 UNIR - Jose Cañas Rey</p>
+    </div>
+  </nav>
 
-  <!-- 5. Funcionamiento -->
-  <section id="funcionamiento">
-    <h3>5. Explicación del Funcionamiento</h3>
-    <p><strong>¿Dónde actúa?</strong> Angular inyecta todo el contenido en el fichero <code>index.html</code>, específicamente dentro de la etiqueta <code>&lt;app-root&gt;</code>.</p>
-    <p><strong>Edición de ficheros:</strong></p>
-    <ul>
-      <li><code>.ts</code>: Lógica del componente (TypeScript).</li>
-      <li><code>.html</code>: Estructura visual (Template).</li>
-      <li><code>.css</code>: Estilos específicos del componente.</li>
-    </ul>
-    <p><strong>Referencias:</strong> Los componentes se llaman unos a otros usando sus selectores (ej: <code>&lt;app-navbar&gt;</code>) dentro del HTML.</p>
-  </section>
+  <!-- Contenido Principal -->
+  <main class="content">
+    <header class="hero-section">
+      <h1>Tutorial de una tecnología/framework</h1>
+      <p class="subtitle">Tutorial Técnico: Angular Framework</p>
+      <div class="author-badge">Autor: Jose Cañas Rey</div>
+    </header>
 
-  <!-- 6. Conclusiones -->
-  <section id="conclusiones">
-    <h3>6. Conclusiones</h3>
-    <p>Angular es un framework robusto que, aunque tiene una curva de aprendizaje inicial debido a TypeScript y su estructura estricta, ofrece herramientas muy potentes como el CLI que facilitan enormemente la creación y mantenimiento de aplicaciones web profesionales.</p>
-  </section>
+    <hr class="divider" />
 
-  <footer>
-    <p>Actividad 2 - Desarrollo de Aplicaciones en Red - UNIR</p>
-  </footer>
+    <!-- 1. Justificación -->
+    <section id="justificacion" class="card">
+      <h2>1. Justificación del framework</h2>
 
+      <h3>¿Para qué sirve?</h3>
+      <p>
+        Angular es una plataforma de desarrollo, construida sobre <strong>TypeScript</strong>,
+        diseñada para crear aplicaciones web de una sola página (SPA). Su objetivo principal es
+        desacoplar la lógica de negocio de la manipulación del DOM, permitiendo crear aplicaciones
+        dinámicas donde el contenido cambia sin recargar la página.
+      </p>
+
+      <h3>¿Qué aplicaciones tiene?</h3>
+      <p>Gracias a su arquitectura modular, Angular es el estándar en:</p>
+      <ul>
+        <li>
+          <strong>Sistemas Enterprise (Banca, Seguros):</strong> Donde la seguridad y el tipado
+          estricto son obligatorios.
+        </li>
+        <li>
+          <strong>Paneles de Administración (Dashboards):</strong> Manejo de grandes volúmenes de
+          datos en tablas y gráficos.
+        </li>
+        <li>
+          <strong>Progressive Web Apps (PWA):</strong> Aplicaciones que pueden instalarse en el
+          móvil y funcionar offline.
+        </li>
+      </ul>
+
+      <h3>¿Sobre qué lenguajes se apoya?</h3>
+      <p>El ecosistema se basa en tres pilares:</p>
+      <ol>
+        <li>
+          <strong>TypeScript:</strong> Un superconjunto de JavaScript que añade tipos estáticos
+          (string, number, boolean) y programación orientada a objetos (clases, interfaces).
+        </li>
+        <li><strong>HTML5:</strong> Para la estructura semántica.</li>
+        <li><strong>CSS/SCSS:</strong> Para el diseño visual.</li>
+      </ol>
+
+      <h3>¿Qué prerrequisitos necesita?</h3>
+      <p>Antes de empezar, el desarrollador debe contar con:</p>
+      <ul>
+        <li>
+          Conocimientos de <strong>ES6+ (JavaScript Moderno)</strong>: Arrow functions, Clases,
+          Módulos.
+        </li>
+        <li>Familiaridad con la línea de comandos (Terminal).</li>
+        <li>Entorno <strong>Node.js</strong> instalado para gestionar paquetes.</li>
+      </ul>
+    </section>
+
+    <!-- 2. Instalación -->
+    <section id="instalacion" class="card">
+      <h2>2. Instalación</h2>
+
+      <h3>¿Se precisa instalación?</h3>
+      <p>
+        Sí. A diferencia de librerías antiguas que se importaban con un simple script, Angular
+        requiere un entorno de compilación local. El navegador no entiende TypeScript ni los
+        decoradores de Angular, por lo que necesitamos un proceso de "transpilación".
+      </p>
+
+      <h3>Pasos para la instalación</h3>
+      <p>
+        <strong>1. Instalar Node.js:</strong> Descargar la versión LTS desde la web oficial. Esto
+        instalará también el gestor de paquetes NPM.
+      </p>
+      <p>Verificamos la instalación en la terminal:</p>
+      <div class="code-block">
+        <pre>
+$ node -v
+v20.11.0
+
+$ npm -v
+10.2.4
+        </pre>
+      </div>
+
+      <p>
+        <strong>2. Instalar Angular CLI:</strong> Es la herramienta de línea de comandos que
+        automatiza la creación de código. Ejecutamos:
+      </p>
+      <div class="code-block" ngNonBindable>
+        <pre>npm install -g @angular/cli</pre>
+      </div>
+
+      <h3>Variables de entorno y Rutas</h3>
+      <p>
+        Es fundamental que la ruta de instalación de NPM esté agregada al <strong>PATH</strong> del
+        sistema operativo (Windows/Mac/Linux). Si esto no está configurado, al escribir el comando
+        <code>ng</code>, el sistema devolverá un error de "comando no reconocido".
+      </p>
+
+      <h3>¿Necesita base de datos?</h3>
+      <p>
+        Angular es una tecnología <strong>Frontend (lado del cliente)</strong>. No tiene base de
+        datos propia. Se comunica mediante peticiones HTTP (AJAX/Fetch) con un servidor Backend
+        (Java, Python, Node) que es quien realmente guarda los datos en SQL o MongoDB.
+      </p>
+    </section>
+
+    <!-- 3. Primeros Pasos -->
+    <section id="primeros-pasos" class="card">
+      <h2>3. Primeros pasos: "Hola Mundo"</h2>
+
+      <h3>Generación del proyecto</h3>
+      <p>
+        Utilizamos el CLI para generar toda la estructura base ("scaffolding"). Esto crea carpetas,
+        archivos de configuración y tests automáticamente.
+      </p>
+
+      <div class="code-block" ngNonBindable>
+        <pre>
+# Crear el proyecto
+ng new hola-mundo-angular
+
+# Entrar en el directorio
+cd hola-mundo-angular
+
+# Arrancar el servidor local
+ng serve --open
+        </pre>
+      </div>
+
+      <h3>Salida en consola esperada</h3>
+      <p>Al arrancar, veremos cómo Webpack o Vite compilan los módulos:</p>
+      <div class="code-block">
+        <pre>
+Initial Chunk Files   | Names         |  Raw Size
+main.js               | main          | 245.12 kB
+styles.css            | styles        |  89.34 kB
+
+Application bundle generation complete. [6.245 seconds]
+Watch mode enabled. Watching for file changes...
+        </pre>
+      </div>
+    </section>
+
+    <!-- 4. Utilización -->
+    <section id="utilizacion" class="card">
+      <h2>4. Utilización del framework</h2>
+
+      <h3>Estructura de Archivos Generada</h3>
+      <p>
+        Un proyecto Angular profesional tiene una estructura estricta. Estos son los ficheros clave
+        que debemos conocer:
+      </p>
+
+      <div class="code-block" ngNonBindable>
+        <pre>
+src/
+├── app/
+│   ├── app.component.ts    <span style="color: #999">// Lógica principal (Clase)</span>
+│   ├── app.component.html  <span style="color: #999">// Vista principal (HTML)</span>
+│   └── app.component.css   <span style="color: #999">// Estilos privados</span>
+├── assets/                 <span style="color: #999">// Imágenes y fuentes</span>
+├── index.html              <span style="color: #999">// Único HTML real que carga</span>
+├── main.ts                 <span style="color: #999">// Punto de arranque (Bootstrap)</span>
+└── styles.css              <span style="color: #999">// Estilos globales de la app</span>
+        </pre>
+      </div>
+
+      <h3>¿Cómo visualizar los resultados?</h3>
+      <p>
+        Angular utiliza <strong>Hot Module Replacement (HMR)</strong>. Esto significa que no
+        necesitamos pulsar F5 en el navegador. Al guardar cualquier cambio en Visual Studio Code, el
+        navegador se actualiza instantáneamente manteniendo el estado de la aplicación.
+      </p>
+    </section>
+
+    <!-- 5. Funcionamiento -->
+    <section id="funcionamiento" class="card">
+      <h2>5. Explicación del funcionamiento</h2>
+
+      <h3>Lógica y Vista: Anatomía de un Componente</h3>
+      <p>
+        La magia de Angular reside en cómo conecta los datos de TypeScript con el HTML. Veamos un
+        ejemplo real de código.
+      </p>
+
+      <p><strong>1. El archivo TypeScript (.ts)</strong>: Define las variables.</p>
+      <div class="code-block" ngNonBindable>
+        <pre>
+import &#123; Component &#125; from '@angular/core';
+
+@Component(&#123;
+  selector: 'app-usuario',
+  templateUrl: './usuario.component.html',
+  styleUrls: ['./usuario.component.css']
+&#125;)
+export class UsuarioComponent &#123;
+  // Propiedades (Variables)
+  nombre: string = 'Jose';
+  rol: string = 'Administrador';
+  activo: boolean = true;
+
+  // Métodos (Funciones)
+  cambiarEstado() &#123;
+    this.activo = !this.activo;
+  &#125;
+&#125;
+</pre
+        >
+      </div>
+
+      <p><strong>2. El archivo HTML (Template)</strong>: Muestra esas variables.</p>
+      <div class="code-block" ngNonBindable>
+        <pre>
+&lt;div class="tarjeta-usuario"&gt;
+  &lt;!-- Interpolación: Muestra texto --&gt;
+  &lt;h2&gt;Perfil de &#123;&#123; nombre &#125;&#125;&lt;/h2&gt;
+  
+  &lt;!-- Directiva Estructural: Condicional --&gt;
+  &lt;p *ngIf="activo; else inactivoRef"&gt;
+    Estado: &lt;span class="verde"&gt;ONLINE&lt;/span&gt;
+  &lt;/p&gt;
+
+  &lt;ng-template #inactivoRef&gt;
+    &lt;p&gt;Estado: &lt;span class="rojo"&gt;OFFLINE&lt;/span&gt;&lt;/p&gt;
+  &lt;/ng-template&gt;
+
+  &lt;!-- Event Binding: Escucha el click --&gt;
+  &lt;button (click)="cambiarEstado()"&gt;
+    Cambiar Conexión
+  &lt;/button&gt;
+&lt;/div&gt;
+</pre
+        >
+      </div>
+
+      <h3>Referenciando ficheros externos y Servicios</h3>
+      <p>
+        Cuando necesitamos datos externos (por ejemplo, una lista de productos desde una API), no
+        escribimos el código en el componente. Usamos <strong>Servicios</strong>.
+      </p>
+
+      <p>Un servicio se inyecta en el componente usando el constructor:</p>
+      <div class="code-block" ngNonBindable>
+        <pre>
+// product.service.ts
+@Injectable(&#123; providedIn: 'root' &#125;)
+export class ProductService &#123;
+  // Simulamos datos externos
+  getProductos() &#123;
+    return ['Ordenador', 'Ratón', 'Teclado'];
+  &#125;
+&#125;
+</pre
+        >
+      </div>
+    </section>
+
+    <!-- 6. Conclusiones -->
+    <section id="conclusiones" class="card">
+      <h2>6. Conclusiones</h2>
+
+      <h3>Alcance del tutorial</h3>
+      <p>
+        En este tutorial hemos explorado las bases fundamentales de Angular. Hemos pasado de una
+        máquina vacía a tener un entorno de desarrollo profesional configurado. Hemos analizado la
+        estructura de carpetas y desglosado la anatomía de los componentes, entendiendo cómo el
+        TypeScript (lógica) "habla" con el HTML (vista) mediante el <em>Data Binding</em>.
+      </p>
+
+      <h3>Objetivos conseguidos</h3>
+      <ul>
+        <li>
+          <strong>Entorno Profesional:</strong> Instalación correcta de Node.js y Angular CLI.
+        </li>
+        <li>
+          <strong>Arquitectura SPA:</strong> Comprensión de cómo funciona una aplicación de página
+          única sin recargas.
+        </li>
+        <li>
+          <strong>Reactividad:</strong> Capacidad de crear interfaces que reaccionan a las acciones
+          del usuario instantáneamente.
+        </li>
+        <li>
+          <strong>Modularidad:</strong> Entendimiento de cómo dividir una web en piezas pequeñas
+          (componentes) reutilizables.
+        </li>
+      </ul>
+      <p>
+        Angular se posiciona así como una herramienta indispensable para el desarrollo web actual,
+        priorizando el orden, la mantenibilidad y la escalabilidad del software.
+      </p>
+    </section>
+  </main>
 </div>

@@ -9,4 +9,7 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('tutorial-angular');
+nombreUsuario: any;
+curso: any;
+variable: any;
 }
